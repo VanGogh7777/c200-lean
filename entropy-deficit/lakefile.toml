@@ -1,0 +1,98 @@
+name = "c200_off_half"
+defaultTargets = ["Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "C200OffHalfLibrary"
+srcDir = "src"
+leanOptions = { warningAsError = true }
+roots = [
+  "C200VenueModel",
+  "ForcedPulse",
+  "U3.Arithmetic",
+  "NativePulse",
+  "PolynomialPulse",
+  "ShortReturn",
+  "CoreEnergy",
+  "PulseRefinement",
+  "Envelope",
+  "Iteration",
+  "Localization",
+  "TranslatedSignEntropy",
+  "PulseSpectrum",
+  "U3.Address",
+  "NativeSpectrum",
+  "ProductLaw",
+  "ResidueLaw",
+  "CarryEncoding",
+  "FiniteCoding",
+  "IndependentBlocks",
+  "CarryBounds",
+  "CarryCode",
+  "WindowBudget",
+  "BlockAssembly",
+  "ChargeEntropy",
+  "FiniteDeficit",
+  "ResidueTransport",
+  "UnboundedBlocks",
+  "U3.Projection",
+  "StrictRate",
+  "FourierFloor",
+  "GaussianLaw",
+  "TwoLift",
+  "Geometry",
+  "ProjectedChannel",
+  "OriginalReports",
+  "FairOrigin",
+  "U3.Weights",
+  "U3.Fibers",
+  "NativeDyadic",
+  "RateMarginCore",
+  "CountableRotors",
+  "U3.Columns",
+  "U3.Mask",
+  "U3.Origin",
+  "RawConverse",
+  "DiagonalBound",
+  "NativeExperiment",
+  "NativeDecoder",
+  "U3.FiniteEntropy",
+  "U3.SharedReports",
+  "U3.ReportEntropy",
+  "U3.Information",
+  "U3.RateLedger",
+  "U3.LabeledSurvivors",
+  "U3.ErasureInformation",
+  "U3.IndependentThinning",
+  "U3.ErasureOutage",
+  "U3.ReportCoordinates",
+  "U3.OptimalInput",
+  "U3.BinaryConcavity",
+  "U3.ShiftChain",
+  "NativeInformation",
+  "EntropyDecoder",
+  "RateDecoderJoin",
+  "IntegerOriginBound",
+  "IntegerConverse",
+  "SpatialLimit",
+  "OverlapBound",
+  "ExactOrigin",
+  "ThermalOrigin",
+  "C200CommonNativeChargeLaw",
+  "GaussianPairs",
+  "GaussianZeroFree",
+  "C200NativeOffHalfOnPhysicalLaw",
+]
+
+[[lean_lib]]
+name = "Solution"
+srcDir = "src"
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "src"

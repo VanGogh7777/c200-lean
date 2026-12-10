@@ -1,0 +1,85 @@
+version: v1
+project:
+  name: Off-half Gaussian capacity of a conserved thermal register
+  description: >
+    On the original dyadic-address register with independent integer Gaussian
+    rotors, the full-charge capacity is positive at every positive temperature
+    away from half-integer offsets. The base-2 entropy of the full charge has a
+    strict linear deficit at all sufficiently large register depths.
+  authors: [Mark Gladden]
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv: [math.IT, math.PR]
+  msc2020: ['94A17', '60E10']
+sources:
+- type: paper
+  title: Reading a conserved thermal register
+  authors: [Mark Gladden]
+  id: sha256:cad09f9259a7f6183f6ec4fe5f749c10c4d3e5b92c5de52b40b7e560cdcaff82
+  location: Section 2 and Eq. (1), printed p. 2, and the full-charge result in Appendix C, printed pp. 13–14.
+  relationship: formalizes
+  note: >
+    The included v1 manuscript is unchanged. The dated coverage note describes
+    the later native proof and its Gaussian Poisson-duality argument.
+- type: paper
+  title: Exotic quantum liquids in Bose–Hubbard models with spatially-modulated symmetries
+  authors: [Pablo Sala, Yizhi You, Johannes Hauschild, Olexei Motrunich]
+  id: arxiv:2307.08761
+  url: https://arxiv.org/abs/2307.08761
+  location: Manuscript reference [1].
+  relationship: background
+  note: The modulated rotor symmetry is a precedent for the integer-charge address.
+- type: paper
+  title: Information Storage in the Stochastic Ising Model
+  authors: [Ziv Goldfeld, Guy Bresler, Yury Polyanskiy]
+  id: arxiv:1805.03027
+  url: https://arxiv.org/abs/1805.03027
+  location: Manuscript reference [2].
+  relationship: background
+  note: Message recovery in a thermal system supplies the operational storage context.
+status:
+  scope: >
+    Full-charge positivity and eventual base-2 entropy deficit for every
+    positive temperature and offset outside the actual half-integer gates,
+    on the countable integer Gaussian product law and original dyadic charge.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+  - declaration: C200.RegistrySurface.native_off_half_capacity_and_deficit
+    file: src/Solution.lean
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    framework: DOT and OpenAI Codex in the AbPh Lean workflow
+    notes: >
+      AI assistance contributed to developing and checking the native proof and
+      preparing the stand-alone claim and native-model comparison. Mark Gladden
+      directed the research and selected the mathematical scope.
+fidelity:
+  divergences: >
+    The Gaussian step uses Poisson summation and duality in place of the printed
+    Jacobi triple-product proof of nonvanishing. A triangular charge-observable
+    entropy bound and an explicit carry code prove the deficit by a different
+    route from the printed 32nd-moment argument. The model uses inverse width
+    1/(2T), all integer outcomes and the exact dyadic charge. The included
+    result concerns full-charge C. One-report folded capacity and operational
+    read/write guarantees are outside the selected statement.
+review:
+  status: agent-reviewed
+  notes: The native-model bridge and both selected endpoints were checked against the frozen manuscript and the exact source model.
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Analysis/SpecialFunctions/Gaussian/PoissonSummation.lean
+  relationship: builds-on
+  note: Pinned Mathlib Gaussian Poisson summation proves the Fourier-duality step.
+alignment:
+  namespace: C200.RegistrySurface
+  statements:
+  - source: "Section 2, p. 2, and Appendix C, pp. 13–14, full-charge C > 0 and the strict charge entropy deficit"
+    lean: C200.RegistrySurface.native_off_half_capacity_and_deficit
+    module: Solution
+    status: proved
