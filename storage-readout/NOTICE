@@ -1,0 +1,14 @@
+C200 / A62U3-001 — Reading a conserved thermal register, v1
+Metered storage and readout
+
+Copyright (c) 2026 Mark Gladden and AbPh contributors.
+
+The AbPh-owned Lean source, included manuscript PDF and native coverage note
+are available under the Apache License, Version 2.0. Mark Gladden authored
+and directed the research. DOT and OpenAI Codex assisted with proof
+development, checking and comparison of the formal statement with the
+native result.
+
+Mathlib and its pinned dependencies retain their original notices,
+attribution and license terms. Their sources remain in their respective
+dependency repositories.

@@ -1,0 +1,105 @@
+version: v1
+project:
+  name: Metered storage and readout of a conserved thermal register
+  description: >
+    For fixed finite binary names of a real offset and positive temperature,
+    every positive rate below full-charge capacity admits a generated code
+    with exponential maximal message reliability for one integer-Gaussian
+    specimen and a fixed number of complete modular reports. A single
+    polynomial bounds setup, writing and reading at all sufficiently large
+    depths. The theorem also gives sparse-array operating bounds and the
+    ideal exact-origin and uncoded-command comparisons.
+  authors: [Mark Gladden]
+  responsible_maintainers:
+  - name: Mark Gladden
+    github: VanGogh7777
+  license: Apache-2.0
+classification:
+  arxiv: [math.IT, math.PR]
+  msc2020: ['94B05', '60J27']
+sources:
+- type: paper
+  title: Reading a conserved thermal register
+  authors: [Mark Gladden]
+  id: sha256:cad09f9259a7f6183f6ec4fe5f749c10c4d3e5b92c5de52b40b7e560cdcaff82
+  location: Sections 1–3, 5 and 7, including Eqs. (1) and (6), and Appendix A, printed pp. 1–3, 5, 7 and 11.
+  relationship: formalizes
+  note: The unchanged v1 PDF is accompanied by a dated note describing the metered native proof and its scope.
+- type: paper
+  title: Exotic quantum liquids in Bose–Hubbard models with spatially-modulated symmetries
+  authors: [Pablo Sala, Yizhi You, Johannes Hauschild, Olexei Motrunich]
+  id: arxiv:2307.08761
+  url: https://arxiv.org/abs/2307.08761
+  location: Manuscript reference [1].
+  relationship: background
+  note: The modulated rotor symmetry is a precedent for the integer-charge address.
+- type: paper
+  title: Information Storage in the Stochastic Ising Model
+  authors: [Ziv Goldfeld, Guy Bresler, Yury Polyanskiy]
+  id: arxiv:1805.03027
+  url: https://arxiv.org/abs/1805.03027
+  location: Manuscript reference [2].
+  relationship: background
+  note: Thermal message recovery supplies the information-storage context.
+- type: paper
+  title: A strengthened asymptotic uniform distribution property
+  authors: [Michel J. G. Weber]
+  location: Manuscript reference [4].
+  relationship: background
+  note: Bernoulli-part extraction underlies the whole-origin converse.
+- type: paper
+  title: Concatenated codes
+  authors: [G. David Forney, Jr.]
+  location: Manuscript reference [5].
+  relationship: background
+  note: The physical code uses inner codebooks and an outer finite-field code.
+- type: paper
+  title: Comparison theorems for reversible Markov chains
+  authors: [Persi Diaconis, Laurent Saloff-Coste]
+  location: Manuscript reference [7].
+  relationship: background
+  note: Reversible path comparison is the mechanism behind the sparse read clock.
+status:
+  scope: >
+    The original dyadic-address register and one-write readout with its
+    Poissonized Metropolis generator and non-resetting marked current. The
+    selected statement gives all fixed positive subcapacity rates, a jointly
+    billed generated code with maximal message error, the native sparse-array
+    and closed-hold quantities, and the ideal whole-origin and optimum uncoded
+    command comparisons.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+  - declaration: C200.P6.Public.metered_storage_and_three_tasks
+    file: src/Solution.lean
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    framework: DOT and OpenAI Codex in the AbPh Lean workflow
+    notes: >
+      AI assistance contributed to the native and portable Lean proofs and
+      their checking. Mark Gladden directed the research and selected the
+      mathematical scope.
+fidelity:
+  divergences: >
+    The printed polynomial-time computability assumption is represented by
+    supplied finite binary tape names with a fixed polynomial clock and
+    certified accuracy. Lean explicitly accounts for the bit, gate, field and
+    container operations of the implementation. The code constants and
+    polynomial witness may depend on the fixed calibration and strict rate.
+    The real-time operating bound uses the stated inverse-polynomial intensity
+    premise, and the attempt count is an expectation. The two decision
+    comparisons are for the ideal experiment in Section 7. The selection
+    concerns the specified modular reports.
+review:
+  status: agent-reviewed
+  notes: The joined theorem was reviewed against the frozen model and the cited manuscript sections.
+alignment:
+  namespace: C200.P6.Public
+  statements:
+  - source: "Sections 1–3, 5 and 7 and Appendix A, coding, sparse readout and the two ideal decision comparisons"
+    lean: C200.P6.Public.metered_storage_and_three_tasks
+    module: Solution
+    status: proved
